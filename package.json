@@ -1,0 +1,57 @@
+{
+  "name": "rn-agent-devtools",
+  "version": "0.1.0",
+  "description": "React Native debugging for coding agents: inspect WebViews inside the app, compare iOS/Android screens, and shrink native build logs to the errors. CLI + Claude Code skill + MCP.",
+  "license": "MIT",
+  "author": "lumpen-mya",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lumpen-mya/rn-agent-devtools.git"
+  },
+  "keywords": [
+    "react-native",
+    "webview",
+    "mcp",
+    "claude-code",
+    "agent",
+    "devtools",
+    "adb",
+    "gradle",
+    "xcodebuild"
+  ],
+  "type": "module",
+  "bin": {
+    "rn-agent-devtools": "dist/bin.js"
+  },
+  "main": "dist/cli.js",
+  "types": "dist/cli.d.ts",
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "pixelmatch": "^8.0.0",
+    "pngjs": "^7.0.0",
+    "ws": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/pngjs": "^6.0.5",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}
