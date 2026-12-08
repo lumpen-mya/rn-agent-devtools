@@ -5,7 +5,7 @@ description: Debug React Native apps from the terminal. Inspect a WebView inside
 
 # rn-agent-devtools
 
-Run `rn-agent-devtools <command>`. If it is not on PATH, install it with `npm i -g github:lumpen-mya/rn-agent-devtools`. Output is short on purpose; add `--json` for structured output.
+Run `rn-agent-devtools <command>`. If it is not on PATH, install it with `npm i -g https://codeload.github.com/lumpen-mya/rn-agent-devtools/tar.gz/main`. Output is short on purpose; add `--json` for structured output.
 
 ## WebView inside the app (Android, needs adb)
 
