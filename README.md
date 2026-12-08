@@ -17,7 +17,7 @@ There are three ways to use it, all from one package:
 ## Install
 
 ```sh
-npm i -g https://codeload.github.com/lumpen-mya/rn-agent-devtools/tar.gz/main
+npm i -g rn-agent-devtools
 rn-agent-devtools install-skill            # Claude Code: ~/.claude/skills (use --project for ./.claude/skills)
 # or MCP:
 claude mcp add rn-agent-devtools -- rn-agent-devtools mcp
