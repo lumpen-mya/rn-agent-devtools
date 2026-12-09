@@ -1,6 +1,6 @@
 {
   "name": "rn-agent-devtools",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React Native debugging for coding agents: inspect WebViews inside the app, compare iOS/Android screens, and shrink native build logs to the errors. CLI + Claude Code skill + MCP.",
   "license": "MIT",
   "author": "lumpen-mya",
