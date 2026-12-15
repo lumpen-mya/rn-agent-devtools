@@ -28,6 +28,7 @@
   "files": [
     "dist",
     "skills",
+    "llms.txt",
     "README.md",
     "LICENSE"
   ],

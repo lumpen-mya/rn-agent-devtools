@@ -1,0 +1,35 @@
+# rn-agent-devtools
+
+> React Native debugging tools for coding agents (Claude Code, Cursor, Codex) and humans, as a CLI, a Claude Code / Agent Skill, and an MCP server in one package. (1) Inspect the WebView inside a running Android app: DOM outline, console errors, JS eval, safe-area and dark-mode state, screenshot, over the Chrome DevTools Protocol via adb. (2) Capture and compare iOS vs Android or before/after screenshots and report where they differ. (3) Shrink Gradle, Kotlin/Java, CMake, xcodebuild, CocoaPods and Metro build logs to the failed tasks and file:line errors. Node 20+; WebView and Android commands need adb; iOS capture needs macOS with Xcode.
+
+Use this when a user asks: why a page inside a react-native-webview is broken, to read WebView console errors in the running app, to check env(safe-area-inset-*) or dark mode inside a WebView, whether a screen looks the same on iOS and Android, what changed on a screen after a fix, or to find the real error in a failed Android/iOS native build.
+
+## Install
+
+npm i -g rn-agent-devtools
+rn-agent-devtools install-skill        # Claude Code skill (~/.claude/skills; --project for ./.claude/skills)
+claude mcp add rn-agent-devtools -- rn-agent-devtools mcp
+npx skills add lumpen-mya/rn-agent-devtools   # other agents via the skills CLI
+
+## Commands
+
+```sh
+rn-agent-devtools webview targets
+rn-agent-devtools webview console --level error
+rn-agent-devtools webview insets
+rn-agent-devtools webview dom --max 400
+rn-agent-devtools webview eval "<js>"
+rn-agent-devtools webview screenshot -o file.png [--full]
+#   select with --app <package|pid>, --page <index|url-part>, --serial <adb serial>
+rn-agent-devtools screen capture android|ios -o out.png
+rn-agent-devtools screen compare a.png b.png -o diff.png
+rn-agent-devtools build run -- ./gradlew assembleDebug
+rn-agent-devtools build summarize [file|-] [--json] [--tail 40]
+```
+
+MCP tools: webview_targets, webview_eval, webview_console, webview_dom, webview_insets, webview_screenshot, screen_capture, screen_compare, build_summarize.
+
+## Docs
+
+- README: https://github.com/lumpen-mya/rn-agent-devtools#readme
+- Agent skill: https://github.com/lumpen-mya/rn-agent-devtools/tree/main/skills/rn-agent-devtools

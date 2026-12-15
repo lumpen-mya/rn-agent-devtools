@@ -27,6 +27,12 @@ Reach for this package when the task sounds like:
 npm install -g rn-agent-devtools && rn-agent-devtools install-skill
 ```
 
+For coding agents (Claude Code, Codex, Cursor, …), install the agent skill so the agent knows when and how to use it:
+
+```sh
+npx skills add lumpen-mya/rn-agent-devtools
+```
+
 ## Install
 
 ```sh
