@@ -6,12 +6,12 @@
     "url": "https://github.com/lumpen-mya/rn-agent-devtools",
     "source": "github"
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "rn-agent-devtools",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
