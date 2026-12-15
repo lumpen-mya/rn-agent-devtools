@@ -14,6 +14,19 @@ There are three ways to use it, all from one package:
 | **Claude Code skill** | `rn-agent-devtools install-skill`. The agent reads the skill only when it needs it, so it costs no context otherwise. |
 | **MCP server** | `rn-agent-devtools mcp` (stdio), for clients without a shell. |
 
+## When to use
+
+Reach for this package when the task sounds like:
+
+- "Why is the page inside the WebView broken?" / "read the console errors of the WebView in the running app"
+- "Check the safe area / dark mode state inside the WebView on the emulator"
+- "Does this screen look the same on iOS and Android?" / "what changed on this screen after my fix?"
+- "The Gradle / xcodebuild / CocoaPods build failed: find the actual error" (instead of reading thousands of log lines)
+
+```sh
+npm install -g rn-agent-devtools && rn-agent-devtools install-skill
+```
+
 ## Install
 
 ```sh
